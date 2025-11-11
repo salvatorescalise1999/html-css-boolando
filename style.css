@@ -6,13 +6,6 @@
     box-sizing: border-box;
 }
 
-
-/* REGOLE GENERALI */
-
-
-
-
-
 /* CLASSI */
 
 .nav-bar {
@@ -33,7 +26,6 @@
     z-index: 1000;
     /* Assicura che rimanga sopra gli altri elementi */
 
-
 }
 
 .uomo-donna-bambini {
@@ -48,51 +40,51 @@
 
 }
 
-main > section{
+main>section {
     width: 80%;
     margin: 0 auto;
     padding-top: 100px;
     padding-bottom: 100px
 }
 
-.row-flex{
+.row-flex {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
 }
 
-.card{
+.card {
     width: calc(100% / 3 - (40px / 3));
     position: relative;
-
+    cursor: pointer;
 
 }
 
-img{
+img {
     max-width: 100%;
     max-height: 100%;
 }
 
-.price-flex{
+.price-flex {
     display: flex;
 }
 
-.price-flex p{
+.price-flex p {
     padding-right: 5px;
     flex-direction: row;
 }
 
-.price-flex p:first-child{
+.price-flex p:first-child {
     color: red;
 
 }
 
-.price-flex p:last-child{
+.price-flex p:last-child {
     text-decoration: line-through;
 
 }
 
-.discount-label{
+.discount-label {
     padding-left: 10px;
     padding-right: 10px;
     color: white;
@@ -103,7 +95,7 @@ img{
 
 }
 
-.sostenibilita-label{
+.sostenibilita-label {
     padding-left: 10px;
     padding-right: 10px;
     color: white;
@@ -112,14 +104,65 @@ img{
     left: 55px;
     bottom: 100px;
 
-
 }
 
-.cuore{
+.cuore {
     position: absolute;
     top: 10px;
     right: 0;
     background-color: white;
     color: black;
     padding: 10px;
+
+}
+
+.display-none {
+    display: none;
+}
+
+.card:hover .display-none {
+    display: block;
+}
+
+.card:hover .display-block {
+    display: none;
+}
+
+.left-zero {
+    left: 0;
+}
+
+footer {
+    background-color: #1a1a1a;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    color: white;
+    justify-content: space-between;
+    align-items: anchor-center;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+
+.footer-row-flex {
+    display: flex;
+    flex-direction: row;
+
+
+}
+
+.sede-legale {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding-top: 20px;
+}
+
+.font-size-footer {
+    font-size: 1.5rem;
+}
+
+.social {
+    padding-top: 10px;
+    font-size: 1.5rem;
 }
