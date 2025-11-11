@@ -121,7 +121,7 @@ img {
 }
 
 .card:hover .display-none {
-    display: block;
+    display: initial;
 }
 
 .card:hover .display-block {
